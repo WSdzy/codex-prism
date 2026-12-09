@@ -1,0 +1,19 @@
+{
+  "language": "auto",
+  "palette": "obsidian",
+  "lightPreset": "crystal",
+  "themeOverride": "auto",
+  "accentTone": "cobalt",
+  "cornerStyle": "balanced",
+  "opticalGlass": "on",
+  "motionLevel": "ultra",
+  "streamFeather": "on",
+  "vialModule": "on",
+  "rippleMode": "on",
+  "rippleScope": "home",
+  "smoothCaret": "on",
+  "mascot": "quad",
+  "performanceMode": "balanced",
+  "pollIntervalMs": 2000,
+  "configVersion": 1
+}

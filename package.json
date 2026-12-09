@@ -1,0 +1,31 @@
+{
+  "name": "codex-prism",
+  "version": "0.2.0",
+  "description": "Optical UI, damped-spring choreography & shallow-water telemetry vial for OpenAI Codex Desktop — derived from Obsidian Prism (GPL-3.0).",
+  "license": "GPL-3.0-only",
+  "private": false,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "codex-prism": "bin/codex-prism.cjs"
+  },
+  "scripts": {
+    "start": "node bin/codex-prism.cjs daemon",
+    "daemon": "node bin/codex-prism.cjs daemon",
+    "inject": "node bin/codex-prism.cjs inject",
+    "remove": "node bin/codex-prism.cjs remove",
+    "launch": "node bin/codex-prism.cjs launch",
+    "status": "node bin/codex-prism.cjs status",
+    "probe": "node bin/codex-prism.cjs probe",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "codex",
+    "optical-ui",
+    "spring-motion",
+    "webgl2",
+    "telemetry-vial",
+    "obsidian-prism"
+  ]
+}

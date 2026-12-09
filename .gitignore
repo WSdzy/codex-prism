@@ -1,0 +1,16 @@
+# Local preferences and daemon state
+/config.json
+/.daemon.pid
+/.config.json.tmp-*
+/.codex/
+/sessions/
+/archived_sessions/
+*.jsonl
+*.log
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated test output
+/node_modules/
+/coverage/
